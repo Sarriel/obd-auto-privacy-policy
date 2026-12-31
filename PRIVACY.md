@@ -1,8 +1,8 @@
 # OBD Auto – Privacy policy
 
-*Last updated: 30 December 2026*
+*Last updated: 31 December 2026*
 
-OBD Auto shows live engine data from a Bluetooth OBD2 adapter on your phone.
+OBD Auto shows live engine data from a Bluetooth OBD2 adapter on your phone and in Android Auto.
 
 ## Data we collect
 
@@ -17,6 +17,9 @@ These are stored only in the app's private storage on your device:
 - best speed timer results, the gear ratios and how quickly the clutch bites, learned for the shift coach, and each vehicle's fuel and distance totals for
   about the last 100 km;
 - the tracks you record or import, your best and last lap times on them, and which track was driven last.
+
+When the app starts for the first time, it looks up the country of the phone's SIM card or network to choose km or miles. Only the
+units are saved.
 
 If one of these files is damaged, the app keeps a copy of it in the same place, so that you can save it and it can perhaps be repaired.
 
@@ -55,8 +58,9 @@ file, the app reads the one file you pick and keeps only its name and the line o
 
 ## Motion sensors
 
-The G-meter, the shift coach and the shift feel widget read the phone's motion sensors (no permission needed), only while
-they are shown. Readings are used for the display and aren't stored; only how the phone sits in each car (which way is
+The G-meter, the shift coach, the shift feel widget and the G-force values use the phone's motion sensors (no permission needed).
+The app reads them only while it's on the phone's or the car's screen: for what you're looking at, and to keep the highest and lowest
+values and graphs on your other pages going. They stop within half a minute after you leave the app or turn the screen off. Readings are used for the display and aren't stored; only how the phone sits in each car (which way is
 forward) is saved on the phone for the next drive. The readings around the last 30 gear
 changes (from the motion sensors and the car, such as rpm, speed, gas pedal and clutch), and whether you said they felt smooth or rough, are kept
 in memory until the app closes. If you share them, the app writes them to a temporary file for the app you choose; the file stays in the app's
@@ -72,6 +76,10 @@ Nothing leaves the phone unless you save or share it yourself, and it goes only 
 - **Sharing cars and pages** leaves tracks, lap times and other results out, but includes the same names and Bluetooth addresses.
 - **Keeping a damaged file** passes it on as it is, with whatever it held of the above.
 - **Sharing the readings of the last gear changes** includes neither your position nor tracks or lap times.
+- **Reporting a problem** makes a file for the developer, and the app shows you all of it first: what you write, the versions of
+  the app and of Android, the phone's model, the car's make, model and years, the adapter's name, and the last things the adapter was asked and answered (such as
+  speed, rpm or the odometer, if the app read them). The app leaves out the name you gave the car, its identification number (VIN), Bluetooth addresses and
+  your location. If you send the report, it's used only to find the problem.
 
 ## Children
 
